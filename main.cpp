@@ -1,9 +1,9 @@
 #include <Arduino.h>
 #include <Adafruit_NeoPixel.h>
 
-#define NEO_PIN     23        // laut Pinout GPIO23, bei Misserfolg anpassen
+#define NEO_PIN     23        // standard pin on YD-RP2040 GPIO23 
 #define NEO_COUNT   1
-#define HELLIGKEIT  60        // 0 bis 255
+#define HELLIGKEIT  60        // 0 - 255 
 const unsigned long Delay1 = 700;  
 
 Adafruit_NeoPixel pixel(NEO_COUNT, NEO_PIN, NEO_GRB + NEO_KHZ800);
