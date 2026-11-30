@@ -1,9 +1,11 @@
 # rp2040-pico-clone-setup-
-> this repository is HEAVINLY based on AI generated Text and Information, this repository is for cheat peaks ONLY and schould not be used as trusted information. pls fact check important information BEFORE using it blindly.
+> This repository is an personal project. mistakes are not excluded. This repository is one short overview not an deep dive database.
 
-how to - easily set up an 2040 rasp pi pico china clone, with debugging and problem resolving
+how to - easily set up an 2040 rasp pi pico china clone, with debugging and problem resolving.
 
-### what suits me best for what purpose 
+## with what software do i even start?
+
+#### what suits me best for what purpose?
 
 #### CircuitPython
 
@@ -19,3 +21,10 @@ how to - easily set up an 2040 rasp pi pico china clone, with debugging and prob
 - wide esp32 support
 - control and speed are important to you (uasyncio, _thread auf beiden Kernen)
 - networking and protocols (Sockets, MQTT, Modbus/OPC-UA), OT-Security relevant
+
+#### C++ 
+
+- complex but fastest codes
+- directly switch from arduino IDE (arduino nano, uno...) to other IDE´s and boards
+- widest support out off box
+- minimal different setup on picos because they act like drives not USB devices. 
