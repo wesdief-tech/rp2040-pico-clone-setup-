@@ -1,6 +1,6 @@
 ## help for common issues 
 
-> these are mostly problems i came across less common or to me unknown issues may not be included
+> these are mostly problems i came across. less common or to me unknown issues may not be included.
 
 ### contents 
 
