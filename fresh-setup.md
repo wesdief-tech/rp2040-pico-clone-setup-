@@ -4,7 +4,7 @@
 
 1. [introduction](#1-introduction)
 2. [hard driver reset](#2-hard-driver-reset)
-3. [unknown pins](#2-unknown-pins)
+3. [unknown pins](#3-unknown-pins)
 
 
 ## 1. introduction 
