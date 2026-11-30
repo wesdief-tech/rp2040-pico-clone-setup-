@@ -1,4 +1,6 @@
 # rp2040-pico-clone-setup-
+> this repository is HEAVINLY based on AI generated Text and Information, this repository is for cheat peaks ONLY and schould not be used as trusted information. pls fact check important information BEFORE using it blindly.
+
 how to - easily set up an 2040 rasp pi pico china clone, with debugging and problem resolving
 
 ### what suits me best for what purpose 
