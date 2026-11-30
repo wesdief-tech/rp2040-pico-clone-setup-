@@ -40,3 +40,7 @@ board_build.core = earlephilhower
 monitor_speed = 115200
 lib_deps = adafruit/Adafruit NeoPixel
 upload_protocol = mbed */
+
+
+
+// code by Claude Sonnet 5.5, issues may accure. testet and working in "vs code-platformIO" 30.11.2026 
