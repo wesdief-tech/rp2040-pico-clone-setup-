@@ -29,11 +29,14 @@ repeat till no RP2 drivers are left
 Don't know specific pins? 
 
 use one of these to find what you need
-
+```
 print(dir(machine.Pin.board))
 
 print(dir(machine.Pin))
 
 print(dir(machine.Pin.cpu))
+```
+
+
 
 
