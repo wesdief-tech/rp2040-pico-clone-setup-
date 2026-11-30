@@ -30,3 +30,13 @@ void loop() {
     delay(Delay1);
   }
 }
+
+
+/* [env:yd_rp2040]
+platform = https://github.com/maxgerhardt/platform-raspberrypi.git
+board = vccgnd_yd_rp2040
+framework = arduino
+board_build.core = earlephilhower
+monitor_speed = 115200
+lib_deps = adafruit/Adafruit NeoPixel
+upload_protocol = mbed */
