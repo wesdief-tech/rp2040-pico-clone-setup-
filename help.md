@@ -10,6 +10,6 @@
 
 ## 1. Neo Pixel 
 
-In my case the YD-RP2040 from AliExpress comes with an disconnected R68 solder pad. This pad is responsible for data transfer between the rp2040 and the Neo pixel, therefore if the Neo pixel is needed this pas need to be shorted by an solder bridge. 
+In my case the YD-RP2040 from AliExpress comes with an disconnected R68 solder pad. This pad is responsible for data transfer between the rp2040 and the Neo pixel, therefore if the Neo pixel is needed this pad needs to be shorted by an solder bridge. 
 
 as Test code for cpp and micro/cirucit.py i have extra files linked. 
