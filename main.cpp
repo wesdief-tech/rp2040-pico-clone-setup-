@@ -1,8 +1,6 @@
 #include <Arduino.h>
 #include <Adafruit_NeoPixel.h>
 
-// env. and config in the detailed description 
-
 #define NEO_PIN     23        // laut Pinout GPIO23, bei Misserfolg anpassen
 #define NEO_COUNT   1
 #define HELLIGKEIT  60        // 0 bis 255
