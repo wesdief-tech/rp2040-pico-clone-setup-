@@ -1,15 +1,13 @@
 #include <Arduino.h>
 #include <Adafruit_NeoPixel.h>
 
-// ==================== EINSTELLUNGEN ====================
+// env. and config in the detailed description 
+
 #define NEO_PIN     23        // laut Pinout GPIO23, bei Misserfolg anpassen
 #define NEO_COUNT   1
 #define HELLIGKEIT  60        // 0 bis 255
-const unsigned long Delay1 = 700;   // Zeit pro Farbe in ms
-// =======================================================
+const unsigned long Delay1 = 700;  
 
-// NEO_GRB für WS2812. Bei Farbfehlern NEO_RGB probieren,
-// bei SK6812-RGBW stattdessen NEO_GRBW
 Adafruit_NeoPixel pixel(NEO_COUNT, NEO_PIN, NEO_GRB + NEO_KHZ800);
 
 void setup() {
@@ -29,7 +27,7 @@ void loop() {
   };
   for (uint32_t f : farben) {
     pixel.setPixelColor(0, f);
-    pixel.show();                 // ohne show() leuchtet nichts
+    pixel.show();            
     Serial.println(f, HEX);
     delay(Delay1);
   }
